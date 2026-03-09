@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Pipeline outputs
+queensberry_output_*/
+chatgpt_ocr_output/
+llm_ocr_*/
+model_eval_*/
+ocr_baseline_*/
+ollama_*_test*/
+*.zip
+page*_only.pdf
+page7_model_probe.json
+page7_ocr_stage1_stage2_benchmark.json
+two_stage_page7_*.json
+approach_comparison.json
+.DS_Store

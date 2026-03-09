@@ -1,0 +1,51 @@
+{
+  "page": 7,
+  "image_file": "page_007.png",
+  "transcription": "I am writing this at Hawthong without my papers. Trust I have preserved all Lord Queensberry's letters, and shall correct this narrative if necessary by reference to them when home.\n\nJ. R.\n\nMonday Aug 22, 1863.",
+  "legibility": "clear",
+  "confidence_estimate": 0.91,
+  "manually_review": false,
+  "illegible_score": 0.08,
+  "layout": {
+    "has_header": false,
+    "has_signature": true,
+    "has_date": true,
+    "has_salutation": false
+  },
+  "entities": [
+    {
+      "text": "Lord Queensberry",
+      "type": "PERSON"
+    },
+    {
+      "text": "J. R.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aug 22, 1863",
+      "type": "DATE"
+    },
+    {
+      "text": "Hawthong",
+      "type": "PLACE"
+    }
+  ],
+  "structured_fields": {
+    "sender": "J. R.",
+    "recipient": null,
+    "date": "1863-08-22",
+    "location_written": "Hawthong",
+    "letter_fragment": true
+  },
+  "letter_grouping": {
+    "letter_id_guess": "letter_001",
+    "is_start_page": false,
+    "is_end_page": true
+  },
+  "topics": [
+    "correspondence preservation",
+    "documentation of events",
+    "Lord Queensberry correspondence"
+  ],
+  "summary": "The author notes that he is writing without his papers but believes he has preserved all of Lord Queensberry's letters and will correct the narrative later if necessary by consulting them."
+}
