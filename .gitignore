@@ -20,3 +20,5 @@ page7_ocr_stage1_stage2_benchmark.json
 two_stage_page7_*.json
 approach_comparison.json
 .DS_Store
+output/
+tmp/

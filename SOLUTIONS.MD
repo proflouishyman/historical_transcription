@@ -57,3 +57,26 @@ Needed a quick way to submit the manuscript pages to ChatGPT via API using an AP
 
 ### Contract consistency
 Outputs are stable page-level JSON records with legibility/confidence/transcription fields and an aggregate manifest.
+
+## 2026-03-09 - Added polished PDF comparison report generator
+
+### Problem
+Needed an easy way to compare outputs across approaches page-by-page, with manuscript image context and both summary/transcription text in one readable artifact.
+
+### Solution
+- Added `build_comparison_report_pdf.py` to generate a styled comparison PDF.
+- Report includes, for each manuscript page:
+  - small thumbnail image
+  - per-approach legibility/confidence table
+  - per-approach summary
+  - per-approach transcription
+- Inputs are loaded from:
+  - `chatgpt_ocr_output/page_json`
+  - `llm_ocr_full_qwen32b_two_stage_merged/page_json`
+- Final output path:
+  - `output/pdf/transcription_comparison_report.pdf`
+
+### Layout notes
+- Title page with legend and clean visual hierarchy.
+- Approach headers color-coded for quick scanning.
+- Monospace transcription blocks preserve line breaks for side-by-side interpretation.
